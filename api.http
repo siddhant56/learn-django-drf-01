@@ -1,0 +1,61 @@
+GET http://localhost:8000/products/ HTTP/1.1
+
+###
+
+GET http://localhost:8000/products/1/ HTTP/1.1
+
+###
+
+DELETE http://localhost:8000/products/1/ HTTP/1.1
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzU5NjgzNjAwLCJpYXQiOjE3NTk2ODMzMDAsImp0aSI6IjZkYzc2ZjcwMTk2ODRiNjM4MzlhYmMzYWQyZjMwZGQ1IiwidXNlcl9pZCI6IjEifQ.kUvgdf5_Km4JXzS5joEEL0e2t2hr39QgGE7Ti0ZQsjw
+
+###
+
+PUT http://localhost:8000/products/1/ HTTP/1.1
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzU5NjgzNjAwLCJpYXQiOjE3NTk2ODMzMDAsImp0aSI6IjZkYzc2ZjcwMTk2ODRiNjM4MzlhYmMzYWQyZjMwZGQ1IiwidXNlcl9pZCI6IjEifQ.kUvgdf5_Km4JXzS5joEEL0e2t2hr39QgGE7Ti0ZQsjw
+
+{
+    "name":"TV Updated API View",
+    "price":300.00,
+    "stock":14,
+    "description":"This is a TV"
+}
+
+###
+
+POST http://localhost:8000/products/ HTTP/1.1
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzU5NjgzNjAwLCJpYXQiOjE3NTk2ODMzMDAsImp0aSI6IjZkYzc2ZjcwMTk2ODRiNjM4MzlhYmMzYWQyZjMwZGQ1IiwidXNlcl9pZCI6IjEifQ.kUvgdf5_Km4JXzS5joEEL0e2t2hr39QgGE7Ti0ZQsjw
+
+{
+    "name":"TV",
+    "price":300.00,
+    "stock":14,
+    "description":"This is a TV"
+}
+
+###
+
+POST http://localhost:8000/api/token/ HTTP/1.1
+Content-Type: application/json
+
+{
+    "username":"admin",
+    "password":"test"
+}
+
+###
+
+GET http://localhost:8000/users/orders/ HTTP/1.1
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzU5Njg0MTQ2LCJpYXQiOjE3NTk2ODM4NDYsImp0aSI6ImVkMzA0N2E4M2I3MDQ3NmM5NzYzYzEzZDBhYWE2NjZiIiwidXNlcl9pZCI6IjEifQ.I4oj7cVaEAX4_ua6NEjL2fE0Jd_UpKNW5pney4N4rNA
+
+
+###
+
+POST http://localhost:8000/api/token/refresh/ HTTP/1.1
+Content-Type: application/json
+
+{
+    "refresh":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc1OTc3MDQ5NywiaWF0IjoxNzU5Njg0MDk3LCJqdGkiOiJlODAwM2M1OTAwZTA0MDk5OTIxMTg0MWJlMzBmMjIwNSIsInVzZXJfaWQiOiIxIn0.wvgoGBq9JJZ_02Cf4ir5XkqI2ADz-zQZjCbw2Orwaew"
+}
